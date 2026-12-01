@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0463-island-perimeter](https://github.com/sanskar-7770/DSA-journey/tree/master/0463-island-perimeter) |
 | [0543-diameter-of-binary-tree](https://github.com/sanskar-7770/DSA-journey/tree/master/0543-diameter-of-binary-tree) |
 ## Binary Tree
 |  |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sanskar-7770/DSA-journey/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0463-island-perimeter](https://github.com/sanskar-7770/DSA-journey/tree/master/0463-island-perimeter) |
 | [0875-koko-eating-bananas](https://github.com/sanskar-7770/DSA-journey/tree/master/0875-koko-eating-bananas) |
 | [1094-car-pooling](https://github.com/sanskar-7770/DSA-journey/tree/master/1094-car-pooling) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/sanskar-7770/DSA-journey/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
@@ -112,4 +114,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1094-car-pooling](https://github.com/sanskar-7770/DSA-journey/tree/master/1094-car-pooling) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0463-island-perimeter](https://github.com/sanskar-7770/DSA-journey/tree/master/0463-island-perimeter) |
+## Matrix
+|  |
+| ------- |
+| [0463-island-perimeter](https://github.com/sanskar-7770/DSA-journey/tree/master/0463-island-perimeter) |
 <!---LeetCode Topics End-->
